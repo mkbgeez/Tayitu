@@ -1,0 +1,152 @@
+[
+    {
+        "items": [
+            {
+                "name": "ፍርፍር",
+                "price": 2,
+                "quantity": 1
+            },
+            {
+                "name": "ዶሮ ወጥ",
+                "price": 3,
+                "quantity": 1
+            },
+            {
+                "name": "ቋንጣ ፍርፍር",
+                "price": 3,
+                "quantity": 1
+            },
+            {
+                "name": "ሸክላ ጥብስ",
+                "price": 3,
+                "quantity": 1
+            }
+        ],
+        "total": 11
+    },
+    {
+        "items": [
+            {
+                "name": "ቡና",
+                "price": 3,
+                "quantity": 1
+            }
+        ],
+        "total": 3
+    },
+    {
+        "items": [
+            {
+                "name": "ፍርፍር",
+                "price": 2,
+                "quantity": 1
+            },
+            {
+                "name": "ሸክላ ጥብስ",
+                "price": 3,
+                "quantity": 1
+            },
+            {
+                "name": "ጠጅ",
+                "price": 3,
+                "quantity": 1
+            },
+            {
+                "name": "ቡና",
+                "price": 3,
+                "quantity": 1
+            }
+        ],
+        "total": 11
+    },
+    {
+        "items": [
+            {
+                "name": "ፍርፍር",
+                "price": 2,
+                "quantity": 14
+            },
+            {
+                "name": "ዶሮ ወጥ",
+                "price": 3,
+                "quantity": 13
+            },
+            {
+                "name": "ቴስቲ ሶያ",
+                "price": 3,
+                "quantity": 10
+            },
+            {
+                "name": "ሽሮ",
+                "price": 3,
+                "quantity": 11
+            },
+            {
+                "name": "ክክ",
+                "price": 1,
+                "quantity": 8
+            },
+            {
+                "name": "ቋንጣ ፍርፍር",
+                "price": 3,
+                "quantity": 7
+            },
+            {
+                "name": "ሸክላ ጥብስ",
+                "price": 3,
+                "quantity": 5
+            },
+            {
+                "name": "በየ አይነቱ",
+                "price": 3,
+                "quantity": 5
+            },
+            {
+                "name": "ክትፎ",
+                "price": 3,
+                "quantity": 6
+            },
+            {
+                "name": "ጠጅ",
+                "price": 3,
+                "quantity": 6
+            },
+            {
+                "name": "ጠላ",
+                "price": 3,
+                "quantity": 6
+            },
+            {
+                "name": "ሃበሻ ቢራ",
+                "price": 3,
+                "quantity": 6
+            },
+            {
+                "name": "ቡና",
+                "price": 3,
+                "quantity": 6
+            }
+        ],
+        "total": 223
+    },
+    {
+        "items": [
+            {
+                "name": "ሃበሻ ቢራ",
+                "price": 3,
+                "quantity": 3
+            },
+            {
+                "name": "ጠላ",
+                "price": 3,
+                "quantity": 4
+            },
+            {
+                "name": "ቡና",
+                "price": 3,
+                "quantity": 10
+            }
+        ],
+        "total": 46
+    }
+]
